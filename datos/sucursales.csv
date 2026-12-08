@@ -1,0 +1,5 @@
+id_sucursal,nombre,zona,capacidad_box
+1,Sede Central,Centro,120
+2,Sede Norte,Norte,80
+3,Sede Sur,Sur,95
+4,Hospital Urgencias,Este,60

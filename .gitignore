@@ -1,0 +1,5 @@
+.venv/
+python/.env
+datos/datos_crudos.csv
+__pycache__/
+*.pyc

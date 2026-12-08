@@ -1,0 +1,16 @@
+id_veterinario,nombre,especialidad,id_sucursal,id_supervisor
+1,Jaime Facundo Rodríguez Araya,Medicina General,3,
+2,Bernardita Guerrero Canales,Exóticos,1,
+3,Macarena Gutiérrez Cabrera,Cirugía,4,
+4,Ricardo Zamorano,Exóticos,4,3
+5,Sofía Valenzuela Olmos,Dermatología,2,1
+6,Muriel Moreno,Exóticos,1,1
+7,Gabriel Sebastián Navarro Jerez,Urgencias,1,2
+8,María Ahumada Riquelme,Medicina General,4,3
+9,Guillermo Javier Contreras Salinas,Urgencias,2,2
+10,Nicole Águila Castro,Urgencias,3,2
+11,Mario Lagos,Dermatología,1,3
+12,Luis José Mendoza Matus,Urgencias,1,3
+13,Fernando Escobar Araya,Exóticos,3,2
+14,Jessica Pizarro Quinteros,Dermatología,2,3
+15,Amanda Edith Tapia Véliz,Exóticos,3,1

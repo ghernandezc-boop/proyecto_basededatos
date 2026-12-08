@@ -1,0 +1,9 @@
+id_tratamiento,nombre,categoria,precio_base
+1,Consulta General,Consulta,25000
+2,Vacuna Séxtuple,Prevención,18000
+3,Vacuna Antirrábica,Prevención,15000
+4,Desparasitación Interna,Prevención,12000
+5,Esterilización,Cirugía,85000
+6,Hemograma Completo,Laboratorio,22000
+7,Curación Herida,Urgencia,30000
+8,Microchip Identificación,Prevención,14000
