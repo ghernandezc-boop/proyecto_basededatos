@@ -1,7 +1,7 @@
--- ============================================================================
--- 01_esquema.sql — Definición del Modelo Relacional (VetAustin Chile)
--- Curso: Sistemas de Bases de Datos para Ciencia de Datos (UTEM)
--- ============================================================================
+﻿
+DROP SCHEMA IF EXISTS vetaustin CASCADE;
+CREATE SCHEMA vetaustin;
+SET search_path TO vetaustin, public;
 
 -- Limpieza previa para ejecución idempotente
 DROP TABLE IF EXISTS auditoria_atenciones CASCADE;
@@ -75,9 +75,7 @@ CREATE TABLE atencion_ingreso (
     edad_al_ingreso  VARCHAR(50),
     id_sucursal      INT NOT NULL REFERENCES sucursal(id_sucursal),
     id_veterinario   INT NOT NULL REFERENCES veterinario(id_veterinario),
-    estado_salida    VARCHAR(60) NOT NULL CHECK (
-        estado_salida IN ('Adoptado', 'Devuelto a Dueño', 'Transferido', 'En Tratamiento')
-    )
+    estado_salida    VARCHAR(60) NOT NULL CHECK (estado_salida IN ('Adoptado', 'Transferido', 'En Tratamiento') OR estado_salida LIKE 'Devuelto a Due%')
 );
 COMMENT ON TABLE atencion_ingreso IS 'Registro histórico de ingresos y atenciones clínicas por paciente.';
 
